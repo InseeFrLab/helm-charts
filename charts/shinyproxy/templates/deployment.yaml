@@ -38,6 +38,13 @@ spec:
             - name: apps-secret-files
               mountPath: /opt/shinyproxy/conf
             {{ end }}
+          env:
+          - name: SHINY_WEBSOCKET_ALLOWED_ORIGINS
+            value: {{ printf "https://%s" .Values.ingress.hostname }}
+          {{- range $k, $v := .Values.proxyDeploy.extraEnv }}
+          - name: {{ $k }}
+            value: {{ $v | quote }}
+          {{- end }}
           ports:
             - name: http
               containerPort: 8080
