@@ -1549,6 +1549,19 @@ entries:
     version: 0.1.0
   shinyproxy:
   - apiVersion: v2
+    created: "2026-12-15T16:23:15.297235239Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.2
+    description: A Helm chart to deploy ShinyProxy (https://www.shinyproxy.io/)
+    digest: 6e725ae804a75688c5490b92ca7af0990f026c0c0287f8677795e84f185440b1
+    name: shinyproxy
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts/releases/download/shinyproxy-2.8.0/shinyproxy-2.8.0.tgz
+    version: 2.8.0
+  - apiVersion: v2
     created: "2026-04-10T07:36:06.8376026Z"
     dependencies:
     - name: library-chart
@@ -1910,4 +1923,4 @@ entries:
     urls:
     - https://github.com/InseeFrLab/helm-charts/releases/download/vtl-lab-0.0.1/vtl-lab-0.0.1.tgz
     version: 0.0.1
-generated: "2026-04-10T07:36:06.837966827Z"
+generated: "2026-12-15T16:23:15.297663349Z"
